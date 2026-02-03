@@ -2,7 +2,7 @@
 
 @section('content')
 <style>
-    /* --- THÈME DATACENTER PRO --- */
+
     :root {
         --primary: #38bdf8;
         --bg-body: #020617;
@@ -25,7 +25,7 @@
         min-height: 100vh;
     }
 
-    /* --- NAVIGATION (Boutons Arrondis Pill) --- */
+    
     .header-actions {
         position: absolute;
         top: 40px;
@@ -52,7 +52,6 @@
     .btn-back { background-color: var(--primary); color: #020617; }
     .btn-back:hover { background-color: white; transform: translateY(-2px); }
 
-    /* --- STATS --- */
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px; }
     .stat-card { 
         background: var(--bg-card); padding: 25px; border-radius: 16px; 
@@ -64,7 +63,7 @@
     .stat-value { font-size: 2.2rem; font-weight: 800; color: var(--text-main); }
     .stat-label { font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; margin-top: 5px; }
 
-    /* --- FILTRES (Correction Invisibilité) --- */
+   
     .section-card { background: var(--bg-card); padding: 30px; border-radius: 20px; margin-bottom: 30px; border: 1px solid var(--border); }
     .filter-input {
         background: rgba(255, 255, 255, 0.03);
